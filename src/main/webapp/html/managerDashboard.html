@@ -1,0 +1,68 @@
+
+<!DOCTYPE HTML>
+<html>
+<head>
+    <title>Home</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta charset="UTF-8">
+
+    
+    <script src="../plugin/jquery-3.7.1.min.js"></script>
+    <script src="../js/managerDashboard.js"></script>
+
+
+    <link rel="stylesheet" href="../plugin/fullCalender/css/fullcalendar.min.css" />
+    <link rel="stylesheet" href="../plugin/fullCalender/css/fullcalendar.print.min.css" media="print" />
+
+
+    <script src="../plugin/fullCalender/js/moment.min.js"></script>
+    <script src="../plugin/fullCalender/js/fullcalendar.min.js"></script>
+   
+</head>
+
+<body>
+<div class="page-container">
+    <div class="stats">
+        <div class="stat-box">
+            <span id="employeeCount">0</span>
+            <p>Employees</p>
+        </div>
+        <div class="stat-box">
+            <span id="totalRequests">0</span>
+            <p>Total Requests</p>
+        </div>
+        <div class="stat-box">
+            <span id="pendingRequests">0</span>
+            <p>Pending</p>
+        </div>
+        <div class="stat-box">
+            <span id="acceptedRequests">0</span>
+            <p>Accepted</p>
+        </div>
+        <div class="stat-box">
+            <span id="rejectedRequests">0</span>
+            <p>Rejected</p>
+        </div>
+    </div>
+
+    <div class="filter">
+        <label><input type="checkbox" class="filterStatus" id="pending" value="pending"> Pending</label>
+        <label><input type="checkbox" class="filterStatus" id="approved" value="approved"> Approved</label>
+        <label><input type="checkbox" class="filterStatus" id="rejected" value="rejected"> Rejected</label>
+    </div>
+
+    <div id="managerCalendar"></div>
+</div>
+
+
+   
+   
+
+
+<!-- JS -->
+<!-- <script src="../static/js/jquery.nicescroll.js"></script>
+<script src="../static/js/scripts.js"></script>
+<script src="../static/js/bootstrap.min.js"></script> -->
+
+</body>
+</html>

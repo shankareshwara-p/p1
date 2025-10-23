@@ -1,0 +1,197 @@
+{
+  "roleField" : [
+    {
+      "title": "role",
+      "id": "role",
+      "inputType": "radio",
+      "mandatory": true,
+      "enable": true,
+      "options": [
+        {
+          "text": "admin",
+          "value": "ADMIN"
+        },
+        {
+          "text": "manager",
+          "value": "MANAGER"
+        },
+        {
+          "text": "employee",
+          "value": "EMPLOYEE"
+        }
+      ]
+    }
+  ],
+  "userRegistrationFields": [
+    {
+      "title": "Name",
+      "id": "name",
+      "inputType": "text",
+      "placeHolder": "username",
+      "mandatory": true,
+      "enable": true
+    },
+    {
+      "title": "email",
+      "id": "email",
+      "inputType": "email",
+      "placeHolder": "example@gmail.com",
+      "mandatory": true,
+      "enable": true
+    },
+    {
+      "title": "Password",
+      "id": "password",
+      "inputType": "password",
+      "placeHolder": "••••••••",
+      "mandatory": true,
+      "enable": true
+    },
+    {
+      "title": "Confirm Password",
+      "id": "confirm-password",
+      "inputType": "password",
+      "placeHolder": "••••••••",
+      "mandatory": true,
+      "enable": true
+    },
+    {
+      "id": "dob",
+      "title": "date of birth",
+      "inputType": "date",
+      "mandatory": false,
+      "required": true
+    },
+    {
+      "title": "Number",
+      "id": "phone",
+      "inputType": "number",
+      "placeHolder": "1234567890",
+      "max": 14,
+      "mandatory": false,
+      "enable": true
+    },
+    {
+      "title": "Gender",
+      "id": "gender",
+      "inputType": "radio",
+      "mandatory": false,
+      "enable": true,
+      "options": [
+        {
+          "text": "male",
+          "value": "male"
+        },
+        {
+          "text": "female",
+          "value": "female"
+        },
+        {
+          "text": "other",
+          "value": "other"
+        }
+      ]
+    },
+    {
+      "title": "address",
+      "id": "address",
+      "inputType": "textarea",
+      "mandatory": false,
+      "placeHolder": "address",
+      "enable": true
+    },
+    {
+      "title": "city",
+      "id": "city",
+      "inputType": "text",
+      "mandatory": false,
+      "placeHolder": "city",
+      "enable": true
+    },
+    {
+      "title": "country",
+      "id": "country",
+      "inputType": "text",
+      "mandatory": false,
+      "placeHolder": "country",
+      "enable": true
+    },
+    {
+      "title": "add",
+      "id": "submit",
+      "inputType": "submit"
+    }
+  ],
+  "loginFields": [
+    {
+      "title": "email",
+      "id": "email",
+      "inputType": "email",
+      "placeHolder": "example@gmail.com",
+      "mandatory": true,
+      "enable": true
+    },
+    {
+      "title": "Password",
+      "id": "password",
+      "inputType": "password",
+      "placeHolder": "••••••••",
+      "mandatory": true,
+      "enable": true
+    },
+    {
+      "title": "Log In",
+      "id": "submit",
+      "inputType": "submit"
+    }
+  ],
+
+  "leaveFields": [
+     {
+      "id": "start_date",
+      "title": "start date",
+      "inputType": "date",
+      "mandatory": true,
+      "required": true
+    },
+     {
+      "id": "end_date",
+      "title": "end date",
+      "inputType": "date",
+      "mandatory": true,
+      "required": true
+    },
+    {
+      "title": "reason",
+      "id": "reason",
+      "inputType": "textarea",
+      "mandatory": false,
+      "placeHolder": "description",
+      "enable": true
+    },
+    {
+      "title": "Apply",
+      "id": "submit",
+      "inputType": "submit"
+    }
+     
+    
+  ],
+
+     "departmentFields": [
+    {
+      "label": "Department Name",
+      "name": "name",
+      "type": "text",
+      "required": true
+    },
+    {
+      "label": "Department Code",
+      "name": "code",
+      "type": "text",
+      "required": true
+    }
+  ]
+}
+
+

@@ -1,0 +1,86 @@
+{
+  "getMyEmployees": {
+    "success": true,
+    "data": [
+      {
+        "id": 1,
+        "email": "john.doe@example.com",
+        "name": "John Doe",
+        "phone": "9876543210",
+        "city": "Chennai",
+        "department_name": "Engineering",
+        "department_code": "ENG01",
+        "role": "MANAGER"
+      },
+      {
+        "id": 2,
+        "email": "jane.smith@example.com",
+        "name": "Jane Smith",
+        "phone": "9123456780",
+        "city": "Bangalore",
+        "department_name": "Human Resources",
+        "department_code": "HR02",
+        "role": "EMPLOYEE"
+      },
+      {
+        "id": 3,
+        "email": "raj.kumar@example.com",
+        "name": "Raj Kumar",
+        "phone": "9988776655",
+        "city": "Hyderabad",
+        "department_name": "Finance",
+        "department_code": "FIN03",
+        "role": "EMPLOYEE"
+      }
+    ]
+  },
+
+  "getDepartments": {
+    "success": true,
+    "data": [
+      { "id": 1, "name": "Engineering" },
+      { "id": 2, "name": "Human Resources" },
+      { "id": 3, "name": "Finance" },
+      { "id": 4, "name": "Marketing" }
+    ]
+  },
+
+  "getManagersByDept": {
+    "1": {
+      "success": true,
+      "data": [
+        { "id": 1, "name": "John Doe" },
+        { "id": 4, "name": "Anita Sharma" }
+      ]
+    },
+    "2": {
+      "success": true,
+      "data": [
+        { "id": 5, "name": "Suresh Kumar" },
+        { "id": 6, "name": "Priya Nair" }
+      ]
+    },
+    "3": {
+      "success": true,
+      "data": [
+        { "id": 7, "name": "Amit Verma" },
+        { "id": 8, "name": "Neha Singh" }
+      ]
+    }
+  },
+
+  "addUser": {
+    "success": true,
+    "message": "User added successfully"
+  },
+
+  "updateEmployee": {
+    "success": true,
+    "message": "Employee updated successfully"
+  },
+
+  "deleteEmployee": {
+    "success": true,
+    "message": "Employee deleted successfully"
+  }
+}

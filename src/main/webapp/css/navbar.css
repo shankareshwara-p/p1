@@ -1,0 +1,53 @@
+
+    nav {
+      background: rgb(0, 0, 0);
+      color: white;
+      padding: 10px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: fixed;
+      top:0;
+      width:100%;
+    }
+ 
+    .logo {
+      font-size: 20px;
+      font-weight: bold;
+    }
+
+    ul {
+      list-style: none;
+      display: flex;
+      gap: 20px;
+    }
+ul li a:active {
+color: yellow;
+}
+    ul li a {
+      text-decoration: none;
+      color: white;
+      font-size: 16px;
+    }
+ 
+    .menu-toggle {
+      display: none;
+      flex-direction: column;
+      cursor: pointer;
+      gap: 5px;
+    }
+ 
+    .menu-toggle span {
+      width: 25px;
+      height: 3px;
+      background: white;
+    }
+
+    .nav-links {
+      display: flex;
+    }
+ 
+
+      
+
+   
